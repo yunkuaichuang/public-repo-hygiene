@@ -45,3 +45,7 @@ git clone https://github.com/yunkuaichuang/public-repo-hygiene.git
 ## 许可证
 
 MIT — 见 [LICENSE](LICENSE)。
+
+---
+
+Part of the open skill library maintained at [yunkuaichuang.com](https://yunkuaichuang.com?utm_source=github&utm_medium=readme&utm_campaign=public-repo-hygiene).
